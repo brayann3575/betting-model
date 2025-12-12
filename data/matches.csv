@@ -1,0 +1,761 @@
+Date,League,HomeTeam,AwayTeam,HomeGoals,AwayGoals,Bookmaker_HomeOdds,Bookmaker_DrawOdds,Bookmaker_AwayOdds
+2023-10-27,EPL,Arsenal,Aston Villa,2,0,2.17,2.71,3.36
+2023-09-18,EPL,Arsenal,Bournemouth,1,3,2.55,3.1,1.91
+2024-03-31,EPL,Arsenal,Brentford,0,1,2.68,2.57,3.26
+2023-10-31,EPL,Arsenal,Brighton,3,0,2.38,2.68,2.99
+2023-09-23,EPL,Arsenal,Chelsea,0,1,2.59,2.78,4.13
+2024-02-06,EPL,Arsenal,Crystal Palace,3,0,2.15,3.08,2.45
+2023-08-15,EPL,Arsenal,Everton,1,0,1.83,2.52,2.82
+2024-01-10,EPL,Arsenal,Fulham,0,0,3.08,3.41,4.02
+2024-01-19,EPL,Arsenal,Liverpool,2,2,2.78,3.83,2.93
+2023-08-15,EPL,Arsenal,Luton,2,1,1.72,3.16,2.28
+2023-08-29,EPL,Arsenal,Manchester City,2,1,1.96,2.62,2.5
+2024-05-12,EPL,Arsenal,Manchester United,3,0,3.27,2.99,2.09
+2024-03-20,EPL,Arsenal,Newcastle,0,1,2.11,2.75,3.08
+2024-01-07,EPL,Arsenal,Nottingham,1,0,2.54,3.55,2.67
+2023-10-20,EPL,Arsenal,Sheffield Utd,1,1,2.03,3.96,2.79
+2024-02-14,EPL,Arsenal,Tottenham,1,1,1.98,3.51,3.63
+2023-11-05,EPL,Arsenal,West Ham,1,2,1.8,3.26,3.47
+2024-02-15,EPL,Arsenal,Wolves,1,1,1.85,3.54,2.73
+2024-04-08,EPL,Arsenal,Burnley,1,2,1.85,3.97,3.04
+2024-02-24,EPL,Aston Villa,Arsenal,3,1,3.29,3.83,3.67
+2023-11-07,EPL,Aston Villa,Bournemouth,0,2,3.45,2.93,2.53
+2024-05-03,EPL,Aston Villa,Brentford,1,0,1.86,3.05,3.59
+2024-01-05,EPL,Aston Villa,Brighton,2,0,3.45,3.09,3.94
+2023-12-25,EPL,Aston Villa,Chelsea,2,0,2.64,3.65,1.9
+2024-02-04,EPL,Aston Villa,Crystal Palace,4,1,3.21,2.94,2.72
+2024-05-06,EPL,Aston Villa,Everton,1,2,1.92,3.51,2.66
+2024-04-02,EPL,Aston Villa,Fulham,0,1,2.22,2.94,3.74
+2023-10-31,EPL,Aston Villa,Liverpool,4,3,2.66,3.16,3.41
+2024-04-27,EPL,Aston Villa,Luton,3,0,2.22,2.69,3.05
+2023-09-16,EPL,Aston Villa,Manchester City,1,0,2.9,2.71,2.12
+2023-09-27,EPL,Aston Villa,Manchester United,0,1,1.66,2.54,4.11
+2024-05-16,EPL,Aston Villa,Newcastle,1,0,1.98,2.64,2.24
+2024-01-01,EPL,Aston Villa,Nottingham,3,0,2.21,3.64,1.83
+2024-03-05,EPL,Aston Villa,Sheffield Utd,0,2,3.03,3.71,2.63
+2024-04-06,EPL,Aston Villa,Tottenham,0,2,3.37,3.25,3.09
+2024-01-26,EPL,Aston Villa,West Ham,6,0,3.14,3.44,3.77
+2024-04-09,EPL,Aston Villa,Wolves,1,0,1.69,3.52,1.97
+2024-02-12,EPL,Aston Villa,Burnley,0,1,2.89,3.02,4.05
+2023-11-07,EPL,Bournemouth,Arsenal,2,1,2.33,3.06,3.66
+2024-04-29,EPL,Bournemouth,Aston Villa,2,1,2.57,3.24,2.74
+2024-05-10,EPL,Bournemouth,Brentford,0,2,3.4,3.93,3.18
+2023-11-17,EPL,Bournemouth,Brighton,1,3,3.36,3.96,4.19
+2024-01-15,EPL,Bournemouth,Chelsea,1,5,1.65,3.73,3.49
+2023-12-23,EPL,Bournemouth,Crystal Palace,1,0,3.39,3.98,3.61
+2024-01-20,EPL,Bournemouth,Everton,2,1,1.52,3.2,1.94
+2023-11-25,EPL,Bournemouth,Fulham,2,1,3.43,2.52,4.13
+2023-08-14,EPL,Bournemouth,Liverpool,2,3,2.09,3.99,3.47
+2023-08-08,EPL,Bournemouth,Luton,2,1,1.84,3.47,2.73
+2024-02-17,EPL,Bournemouth,Manchester City,1,1,2.12,3.72,3.44
+2023-11-27,EPL,Bournemouth,Manchester United,3,3,2.32,3.67,2.95
+2023-08-06,EPL,Bournemouth,Newcastle,4,0,2.88,3.3,3.6
+2023-08-01,EPL,Bournemouth,Nottingham,3,0,3.41,3.41,2.35
+2024-04-24,EPL,Bournemouth,Sheffield Utd,1,2,3.13,3.95,2.01
+2024-03-13,EPL,Bournemouth,Tottenham,2,3,2.2,3.38,2.74
+2023-09-20,EPL,Bournemouth,West Ham,1,2,2.9,3.69,2.9
+2024-04-18,EPL,Bournemouth,Wolves,0,0,2.49,2.99,3.32
+2023-11-03,EPL,Bournemouth,Burnley,0,0,2.3,3.55,2.23
+2024-01-17,EPL,Brentford,Arsenal,4,1,1.85,2.63,2.09
+2024-04-05,EPL,Brentford,Aston Villa,1,1,2.46,3.53,3.03
+2024-04-09,EPL,Brentford,Bournemouth,0,1,3.47,3.3,4.02
+2023-08-07,EPL,Brentford,Brighton,2,0,2.87,3.77,3.6
+2023-11-27,EPL,Brentford,Chelsea,0,1,2.25,2.53,2.57
+2023-10-06,EPL,Brentford,Crystal Palace,0,2,2.8,3.22,3.2
+2024-03-13,EPL,Brentford,Everton,2,1,1.99,3.25,2.59
+2023-11-03,EPL,Brentford,Fulham,1,0,1.61,3.76,1.92
+2024-02-19,EPL,Brentford,Liverpool,4,4,2.64,2.92,3.65
+2023-09-16,EPL,Brentford,Luton,1,0,2.91,3.65,2.01
+2024-04-17,EPL,Brentford,Manchester City,1,1,1.63,3.98,2.57
+2023-11-02,EPL,Brentford,Manchester United,3,0,1.71,3.78,3.59
+2024-04-23,EPL,Brentford,Newcastle,1,3,3.09,2.8,2.19
+2024-05-22,EPL,Brentford,Nottingham,1,2,2.4,3.57,3.96
+2023-11-12,EPL,Brentford,Sheffield Utd,2,1,1.96,3.31,2.84
+2024-01-04,EPL,Brentford,Tottenham,1,3,1.8,2.97,2.4
+2024-03-15,EPL,Brentford,West Ham,3,1,2.41,3.41,3.01
+2024-05-09,EPL,Brentford,Wolves,2,2,2.19,2.77,3.98
+2023-11-19,EPL,Brentford,Burnley,2,1,2.95,3.39,2.05
+2023-09-20,EPL,Brighton,Arsenal,0,2,2.97,3.9,4.02
+2023-12-27,EPL,Brighton,Aston Villa,2,2,2.26,3.62,2.29
+2023-08-17,EPL,Brighton,Bournemouth,0,3,2.67,2.55,3.99
+2024-01-08,EPL,Brighton,Brentford,0,0,2.22,3.37,3.32
+2023-11-26,EPL,Brighton,Chelsea,0,1,3.22,3.3,2.24
+2024-01-05,EPL,Brighton,Crystal Palace,1,1,1.88,2.55,2.93
+2023-11-22,EPL,Brighton,Everton,2,0,2.49,3.65,2.05
+2023-10-26,EPL,Brighton,Fulham,1,1,3.46,3.76,3.88
+2024-04-11,EPL,Brighton,Liverpool,0,0,1.54,2.66,3.72
+2023-11-04,EPL,Brighton,Luton,0,0,3.48,3.4,3.74
+2023-08-07,EPL,Brighton,Manchester City,0,1,2.77,3.6,3.84
+2023-11-27,EPL,Brighton,Manchester United,3,2,2.04,3.44,2.78
+2024-02-18,EPL,Brighton,Newcastle,2,0,2.63,3.98,2.93
+2024-05-04,EPL,Brighton,Nottingham,2,1,3.17,3.98,3.06
+2023-09-10,EPL,Brighton,Sheffield Utd,0,1,2.05,3.33,3.36
+2024-05-13,EPL,Brighton,Tottenham,0,0,3.25,3.4,3.24
+2024-02-09,EPL,Brighton,West Ham,2,1,1.67,3.4,2.39
+2024-03-14,EPL,Brighton,Wolves,1,0,3.4,3.09,4.09
+2024-03-31,EPL,Brighton,Burnley,0,1,1.6,3.24,3.23
+2023-08-17,EPL,Chelsea,Arsenal,0,0,2.33,3.56,3.24
+2023-11-10,EPL,Chelsea,Aston Villa,0,0,2.68,3.04,2.02
+2024-04-20,EPL,Chelsea,Bournemouth,2,1,2.78,3.64,3.54
+2023-08-16,EPL,Chelsea,Brentford,3,1,3.35,2.77,3.16
+2023-11-11,EPL,Chelsea,Brighton,5,2,1.57,3.39,2.35
+2023-08-15,EPL,Chelsea,Crystal Palace,1,1,3.11,3.31,3.39
+2024-04-25,EPL,Chelsea,Everton,2,2,2.56,3.91,3.72
+2023-10-04,EPL,Chelsea,Fulham,3,3,1.98,2.67,2.65
+2024-02-09,EPL,Chelsea,Liverpool,0,0,3.32,2.57,2.06
+2023-10-01,EPL,Chelsea,Luton,2,3,2.73,2.75,4.18
+2024-03-05,EPL,Chelsea,Manchester City,2,1,1.57,3.94,3.78
+2024-01-25,EPL,Chelsea,Manchester United,1,2,2.48,3.99,3.95
+2023-12-01,EPL,Chelsea,Newcastle,1,3,1.76,3.83,4.09
+2024-04-07,EPL,Chelsea,Nottingham,2,1,2.95,3.24,1.99
+2023-11-23,EPL,Chelsea,Sheffield Utd,0,2,3.15,3.02,3.43
+2024-02-04,EPL,Chelsea,Tottenham,6,2,1.82,3.82,3.89
+2024-04-14,EPL,Chelsea,West Ham,0,2,3.16,3.26,1.82
+2023-10-13,EPL,Chelsea,Wolves,2,2,2.36,3.76,2.74
+2023-08-12,EPL,Chelsea,Burnley,1,2,1.63,3.37,2.63
+2023-09-02,EPL,Crystal Palace,Arsenal,4,1,2.15,3.23,3.65
+2024-05-11,EPL,Crystal Palace,Aston Villa,2,1,2.89,2.83,2.0
+2023-10-23,EPL,Crystal Palace,Bournemouth,2,2,2.3,2.91,4.16
+2024-05-07,EPL,Crystal Palace,Brentford,0,0,2.93,3.34,2.93
+2023-08-08,EPL,Crystal Palace,Brighton,0,0,3.04,3.77,3.63
+2023-12-31,EPL,Crystal Palace,Chelsea,0,2,1.5,3.4,3.26
+2024-03-01,EPL,Crystal Palace,Everton,0,0,2.66,2.9,3.71
+2023-11-03,EPL,Crystal Palace,Fulham,0,0,2.94,3.49,3.62
+2023-09-15,EPL,Crystal Palace,Liverpool,2,0,1.78,3.25,3.28
+2024-05-15,EPL,Crystal Palace,Luton,0,1,3.27,2.62,3.78
+2023-12-01,EPL,Crystal Palace,Manchester City,1,2,1.56,3.9,1.92
+2023-10-23,EPL,Crystal Palace,Manchester United,3,1,2.61,3.4,3.68
+2023-08-12,EPL,Crystal Palace,Newcastle,0,0,1.99,2.74,3.89
+2023-11-27,EPL,Crystal Palace,Nottingham,0,0,2.37,2.57,2.19
+2024-02-18,EPL,Crystal Palace,Sheffield Utd,0,1,2.31,2.83,2.8
+2024-03-07,EPL,Crystal Palace,Tottenham,0,3,2.24,3.98,1.9
+2024-02-02,EPL,Crystal Palace,West Ham,2,3,3.32,2.82,3.3
+2023-08-14,EPL,Crystal Palace,Wolves,0,2,3.44,2.77,3.85
+2023-12-08,EPL,Crystal Palace,Burnley,2,0,1.69,3.48,2.55
+2024-05-13,EPL,Everton,Arsenal,0,2,1.97,2.61,2.21
+2024-05-10,EPL,Everton,Aston Villa,2,2,1.57,3.6,3.39
+2023-12-08,EPL,Everton,Bournemouth,3,0,1.75,2.85,1.92
+2024-01-08,EPL,Everton,Brentford,0,0,2.51,2.56,2.16
+2024-01-25,EPL,Everton,Brighton,0,4,2.19,3.3,2.1
+2024-04-20,EPL,Everton,Chelsea,2,0,1.81,2.85,4.11
+2023-08-26,EPL,Everton,Crystal Palace,2,0,3.24,3.36,1.87
+2023-10-08,EPL,Everton,Fulham,1,1,2.65,3.02,2.18
+2023-11-06,EPL,Everton,Liverpool,3,0,2.31,2.99,3.4
+2023-12-21,EPL,Everton,Luton,3,1,2.76,3.41,3.15
+2024-04-23,EPL,Everton,Manchester City,2,0,2.71,3.5,3.29
+2024-01-01,EPL,Everton,Manchester United,2,0,1.72,2.72,3.06
+2023-08-21,EPL,Everton,Newcastle,1,2,1.89,2.51,3.35
+2024-05-16,EPL,Everton,Nottingham,1,1,1.83,3.43,3.06
+2024-04-19,EPL,Everton,Sheffield Utd,2,4,2.86,2.77,3.06
+2024-04-19,EPL,Everton,Tottenham,1,1,3.13,3.06,3.06
+2024-04-27,EPL,Everton,West Ham,1,1,2.72,3.12,3.82
+2024-02-18,EPL,Everton,Wolves,2,1,3.12,3.65,2.16
+2023-12-27,EPL,Everton,Burnley,0,1,1.69,2.54,3.34
+2024-04-14,EPL,Fulham,Arsenal,1,1,2.05,3.4,3.42
+2023-08-19,EPL,Fulham,Aston Villa,1,0,2.71,3.01,3.97
+2023-10-09,EPL,Fulham,Bournemouth,2,0,2.21,2.6,3.05
+2023-09-27,EPL,Fulham,Brentford,0,3,2.17,3.5,4.19
+2024-05-13,EPL,Fulham,Brighton,2,2,3.01,2.76,2.78
+2023-08-30,EPL,Fulham,Chelsea,0,2,1.97,3.1,2.17
+2024-04-28,EPL,Fulham,Crystal Palace,4,1,2.51,2.74,1.95
+2024-04-14,EPL,Fulham,Everton,0,0,3.37,3.33,2.53
+2024-03-26,EPL,Fulham,Liverpool,3,2,2.29,3.31,3.31
+2023-08-14,EPL,Fulham,Luton,1,0,1.66,3.1,2.22
+2023-11-18,EPL,Fulham,Manchester City,3,2,3.3,3.74,2.56
+2024-01-20,EPL,Fulham,Manchester United,1,2,2.6,3.95,2.84
+2024-04-10,EPL,Fulham,Newcastle,1,1,2.71,3.05,2.73
+2023-09-25,EPL,Fulham,Nottingham,0,1,2.09,3.15,2.21
+2024-04-08,EPL,Fulham,Sheffield Utd,0,0,2.74,3.45,2.35
+2023-11-24,EPL,Fulham,Tottenham,0,2,2.31,3.48,2.65
+2023-10-01,EPL,Fulham,West Ham,0,2,2.46,2.53,2.42
+2024-03-29,EPL,Fulham,Wolves,1,0,2.76,2.8,1.96
+2024-04-12,EPL,Fulham,Burnley,0,1,1.7,3.23,2.16
+2023-08-21,EPL,Liverpool,Arsenal,1,1,3.41,2.7,2.05
+2024-03-19,EPL,Liverpool,Aston Villa,1,2,2.42,3.46,3.38
+2023-10-26,EPL,Liverpool,Bournemouth,1,1,2.86,2.56,2.0
+2023-12-11,EPL,Liverpool,Brentford,0,0,2.52,3.08,2.91
+2023-12-16,EPL,Liverpool,Brighton,3,2,1.54,2.62,4.12
+2023-09-18,EPL,Liverpool,Chelsea,1,0,2.01,2.89,1.97
+2024-04-25,EPL,Liverpool,Crystal Palace,2,1,2.66,3.62,3.75
+2023-12-02,EPL,Liverpool,Everton,2,0,2.28,2.75,2.46
+2023-09-08,EPL,Liverpool,Fulham,1,2,3.19,3.88,2.41
+2024-04-14,EPL,Liverpool,Luton,4,3,1.76,3.59,3.76
+2024-02-07,EPL,Liverpool,Manchester City,2,1,1.71,2.73,2.03
+2024-03-11,EPL,Liverpool,Manchester United,1,4,3.26,3.49,2.55
+2023-09-23,EPL,Liverpool,Newcastle,2,2,3.17,2.52,3.6
+2023-11-19,EPL,Liverpool,Nottingham,3,0,2.4,3.58,3.93
+2023-09-26,EPL,Liverpool,Sheffield Utd,2,1,2.28,3.1,3.9
+2024-04-10,EPL,Liverpool,Tottenham,0,0,2.47,3.4,3.25
+2024-02-08,EPL,Liverpool,West Ham,1,3,2.54,3.06,2.09
+2024-01-08,EPL,Liverpool,Wolves,1,3,2.34,3.45,3.69
+2023-09-30,EPL,Liverpool,Burnley,1,1,3.46,2.75,3.48
+2023-10-08,EPL,Luton,Arsenal,3,1,3.18,2.78,3.73
+2024-03-18,EPL,Luton,Aston Villa,0,0,3.31,3.86,3.67
+2023-09-26,EPL,Luton,Bournemouth,0,0,3.0,3.49,4.1
+2024-01-10,EPL,Luton,Brentford,0,0,2.05,3.68,4.14
+2024-03-15,EPL,Luton,Brighton,1,0,1.57,2.59,3.98
+2024-04-04,EPL,Luton,Chelsea,1,1,2.6,2.69,3.92
+2023-10-26,EPL,Luton,Crystal Palace,2,1,1.9,3.35,2.91
+2024-02-12,EPL,Luton,Everton,1,0,2.34,2.63,3.44
+2024-01-24,EPL,Luton,Fulham,0,2,2.59,2.62,2.9
+2023-12-03,EPL,Luton,Liverpool,3,0,3.0,2.94,3.69
+2024-05-03,EPL,Luton,Manchester City,2,0,1.83,3.0,3.62
+2023-08-26,EPL,Luton,Manchester United,3,1,2.62,3.33,2.03
+2024-02-13,EPL,Luton,Newcastle,2,1,3.43,2.81,3.06
+2023-09-11,EPL,Luton,Nottingham,2,2,2.4,3.34,2.2
+2023-08-08,EPL,Luton,Sheffield Utd,1,1,3.29,3.48,2.17
+2023-08-21,EPL,Luton,Tottenham,0,4,2.95,2.98,4.19
+2024-02-12,EPL,Luton,West Ham,0,1,2.94,3.84,1.99
+2024-02-29,EPL,Luton,Wolves,4,1,2.01,3.73,3.91
+2024-01-10,EPL,Luton,Burnley,0,0,1.78,3.02,2.88
+2024-04-28,EPL,Manchester City,Arsenal,3,2,1.71,2.97,1.81
+2023-10-06,EPL,Manchester City,Aston Villa,2,0,2.89,3.27,2.53
+2024-04-08,EPL,Manchester City,Bournemouth,0,3,2.83,2.89,3.98
+2023-11-08,EPL,Manchester City,Brentford,0,1,2.26,2.69,2.79
+2023-11-10,EPL,Manchester City,Brighton,0,1,2.06,3.79,2.5
+2023-11-29,EPL,Manchester City,Chelsea,1,2,2.06,3.81,2.07
+2024-01-08,EPL,Manchester City,Crystal Palace,0,0,2.44,2.95,3.24
+2023-11-28,EPL,Manchester City,Everton,1,3,1.87,2.62,2.37
+2024-02-17,EPL,Manchester City,Fulham,4,1,3.32,3.5,3.79
+2023-08-26,EPL,Manchester City,Liverpool,2,2,1.83,2.76,4.08
+2023-10-15,EPL,Manchester City,Luton,2,0,2.48,3.48,4.08
+2023-09-30,EPL,Manchester City,Manchester United,2,0,2.44,2.57,2.14
+2024-05-17,EPL,Manchester City,Newcastle,1,0,2.39,3.21,3.22
+2024-05-21,EPL,Manchester City,Nottingham,0,2,3.11,3.36,3.03
+2023-09-28,EPL,Manchester City,Sheffield Utd,1,1,2.51,3.81,2.98
+2023-11-16,EPL,Manchester City,Tottenham,0,1,2.96,3.82,3.41
+2024-01-05,EPL,Manchester City,West Ham,0,4,2.02,2.59,3.25
+2023-12-25,EPL,Manchester City,Wolves,1,0,2.69,3.32,3.96
+2024-02-26,EPL,Manchester City,Burnley,2,2,1.78,2.67,2.17
+2024-02-29,EPL,Manchester United,Arsenal,2,4,3.12,2.82,2.92
+2023-10-12,EPL,Manchester United,Aston Villa,2,0,2.11,3.68,2.87
+2023-11-26,EPL,Manchester United,Bournemouth,3,1,2.91,3.53,2.7
+2023-12-26,EPL,Manchester United,Brentford,0,1,2.18,3.28,2.71
+2023-08-31,EPL,Manchester United,Brighton,2,3,2.88,2.71,2.97
+2024-03-21,EPL,Manchester United,Chelsea,1,0,2.29,2.97,2.15
+2023-12-12,EPL,Manchester United,Crystal Palace,2,0,2.71,3.74,4.16
+2024-01-12,EPL,Manchester United,Everton,1,1,2.46,3.3,2.2
+2023-08-21,EPL,Manchester United,Fulham,1,1,3.43,3.34,2.63
+2024-04-29,EPL,Manchester United,Liverpool,2,0,2.97,2.95,2.58
+2023-10-30,EPL,Manchester United,Luton,1,3,3.32,3.58,3.08
+2023-09-15,EPL,Manchester United,Manchester City,1,1,1.57,3.95,4.08
+2023-10-14,EPL,Manchester United,Newcastle,2,0,1.91,3.64,2.73
+2023-11-24,EPL,Manchester United,Nottingham,3,4,1.51,3.46,2.52
+2024-02-05,EPL,Manchester United,Sheffield Utd,0,0,3.35,2.53,2.94
+2024-02-10,EPL,Manchester United,Tottenham,1,1,2.17,3.6,3.07
+2023-10-06,EPL,Manchester United,West Ham,2,0,2.98,3.75,3.58
+2024-04-21,EPL,Manchester United,Wolves,3,1,2.95,2.92,3.45
+2023-09-14,EPL,Manchester United,Burnley,1,1,3.41,3.28,2.52
+2023-08-13,EPL,Newcastle,Arsenal,2,0,2.83,2.82,3.87
+2023-11-26,EPL,Newcastle,Aston Villa,0,0,2.14,3.21,2.34
+2024-01-30,EPL,Newcastle,Bournemouth,2,0,2.51,3.17,3.21
+2023-08-22,EPL,Newcastle,Brentford,1,2,2.63,2.68,4.0
+2023-09-18,EPL,Newcastle,Brighton,0,3,2.14,2.5,3.03
+2024-01-04,EPL,Newcastle,Chelsea,1,1,3.36,3.74,2.11
+2024-03-05,EPL,Newcastle,Crystal Palace,3,3,2.63,3.9,3.83
+2023-08-11,EPL,Newcastle,Everton,2,0,3.4,3.55,2.52
+2023-09-10,EPL,Newcastle,Fulham,1,2,2.45,2.67,3.32
+2023-08-16,EPL,Newcastle,Liverpool,1,1,2.24,3.8,3.55
+2023-08-03,EPL,Newcastle,Luton,1,2,2.13,3.47,2.75
+2023-11-26,EPL,Newcastle,Manchester City,2,0,3.06,3.32,2.04
+2024-04-24,EPL,Newcastle,Manchester United,4,1,2.69,2.51,2.91
+2024-01-28,EPL,Newcastle,Nottingham,3,2,1.65,3.07,2.68
+2023-09-24,EPL,Newcastle,Sheffield Utd,0,0,2.54,3.02,2.69
+2024-03-01,EPL,Newcastle,Tottenham,3,3,1.8,3.85,3.5
+2023-11-04,EPL,Newcastle,West Ham,1,3,2.8,3.47,3.15
+2024-01-28,EPL,Newcastle,Wolves,4,0,2.55,3.86,2.19
+2024-01-21,EPL,Newcastle,Burnley,3,0,1.62,2.72,1.82
+2023-09-30,EPL,Nottingham,Arsenal,0,2,3.4,3.94,3.29
+2023-08-08,EPL,Nottingham,Aston Villa,1,2,1.92,2.57,3.82
+2023-10-28,EPL,Nottingham,Bournemouth,3,5,3.34,2.76,2.31
+2024-04-03,EPL,Nottingham,Brentford,2,1,2.29,3.78,3.66
+2023-09-05,EPL,Nottingham,Brighton,3,2,2.21,3.89,2.35
+2023-11-09,EPL,Nottingham,Chelsea,2,0,1.99,3.1,3.95
+2023-11-25,EPL,Nottingham,Crystal Palace,0,4,1.57,2.59,2.87
+2023-11-24,EPL,Nottingham,Everton,2,3,1.56,3.76,3.6
+2023-10-07,EPL,Nottingham,Fulham,0,1,2.66,3.15,3.19
+2023-10-23,EPL,Nottingham,Liverpool,1,4,2.5,2.81,3.22
+2024-04-27,EPL,Nottingham,Luton,1,0,3.26,3.19,2.03
+2024-01-28,EPL,Nottingham,Manchester City,3,0,2.06,3.14,1.89
+2023-12-16,EPL,Nottingham,Manchester United,0,1,1.9,2.81,1.82
+2023-09-07,EPL,Nottingham,Newcastle,0,0,2.96,3.46,2.8
+2023-09-16,EPL,Nottingham,Sheffield Utd,3,0,3.11,3.98,3.61
+2024-04-11,EPL,Nottingham,Tottenham,1,2,2.54,2.9,3.31
+2023-09-20,EPL,Nottingham,West Ham,2,2,2.24,3.9,3.79
+2023-10-12,EPL,Nottingham,Wolves,4,1,2.19,3.0,4.15
+2023-09-01,EPL,Nottingham,Burnley,4,0,2.27,3.86,1.84
+2024-01-15,EPL,Sheffield Utd,Arsenal,3,1,1.6,3.26,3.52
+2023-12-29,EPL,Sheffield Utd,Aston Villa,3,1,2.13,3.72,3.0
+2023-11-21,EPL,Sheffield Utd,Bournemouth,4,0,1.54,3.09,2.26
+2023-09-19,EPL,Sheffield Utd,Brentford,2,1,2.37,3.53,2.6
+2023-12-06,EPL,Sheffield Utd,Brighton,2,1,3.0,2.65,2.47
+2023-08-06,EPL,Sheffield Utd,Chelsea,1,1,2.6,3.97,3.13
+2024-04-22,EPL,Sheffield Utd,Crystal Palace,0,1,2.53,3.61,3.31
+2024-03-17,EPL,Sheffield Utd,Everton,0,1,1.64,3.15,3.47
+2024-05-09,EPL,Sheffield Utd,Fulham,2,0,2.85,3.56,3.26
+2023-10-18,EPL,Sheffield Utd,Liverpool,3,0,1.93,3.91,1.82
+2023-08-07,EPL,Sheffield Utd,Luton,1,1,2.01,3.18,4.1
+2024-05-09,EPL,Sheffield Utd,Manchester City,0,2,2.37,2.64,3.6
+2024-04-04,EPL,Sheffield Utd,Manchester United,1,1,1.96,3.32,3.41
+2024-03-12,EPL,Sheffield Utd,Newcastle,2,1,1.93,2.91,2.39
+2023-12-16,EPL,Sheffield Utd,Nottingham,2,0,3.27,3.07,2.98
+2024-02-25,EPL,Sheffield Utd,Tottenham,1,2,3.34,3.38,3.09
+2024-02-04,EPL,Sheffield Utd,West Ham,3,1,3.17,3.25,3.08
+2024-03-01,EPL,Sheffield Utd,Wolves,1,2,2.51,2.58,2.98
+2023-12-11,EPL,Sheffield Utd,Burnley,3,0,3.07,3.91,3.59
+2023-12-31,EPL,Tottenham,Arsenal,2,2,2.21,3.03,3.79
+2023-12-15,EPL,Tottenham,Aston Villa,3,3,1.66,3.74,2.64
+2024-05-11,EPL,Tottenham,Bournemouth,2,1,2.42,3.12,3.53
+2024-04-02,EPL,Tottenham,Brentford,2,2,1.67,2.53,2.2
+2024-02-17,EPL,Tottenham,Brighton,1,0,1.92,2.97,2.2
+2024-05-15,EPL,Tottenham,Chelsea,1,2,2.36,3.31,3.47
+2024-02-21,EPL,Tottenham,Crystal Palace,2,1,2.89,3.24,4.04
+2024-01-18,EPL,Tottenham,Everton,1,5,1.64,3.21,3.15
+2023-11-26,EPL,Tottenham,Fulham,1,3,3.08,3.18,2.24
+2024-03-11,EPL,Tottenham,Liverpool,1,3,1.58,3.22,2.24
+2024-03-08,EPL,Tottenham,Luton,3,1,2.62,2.98,2.33
+2023-09-29,EPL,Tottenham,Manchester City,0,0,2.95,3.49,3.5
+2023-12-02,EPL,Tottenham,Manchester United,1,0,1.69,2.66,1.92
+2024-02-27,EPL,Tottenham,Newcastle,2,2,2.74,3.61,2.21
+2024-01-17,EPL,Tottenham,Nottingham,3,3,2.33,3.57,2.73
+2024-05-05,EPL,Tottenham,Sheffield Utd,5,1,2.82,3.69,2.45
+2024-01-03,EPL,Tottenham,West Ham,2,0,2.43,2.92,3.37
+2024-04-13,EPL,Tottenham,Wolves,6,0,2.43,2.9,2.8
+2023-10-16,EPL,Tottenham,Burnley,4,2,3.15,3.77,2.4
+2024-05-13,EPL,West Ham,Arsenal,0,1,3.1,3.51,1.81
+2024-05-17,EPL,West Ham,Aston Villa,1,3,1.53,2.53,4.0
+2023-08-03,EPL,West Ham,Bournemouth,0,1,2.75,3.8,3.21
+2023-12-17,EPL,West Ham,Brentford,3,1,3.36,3.01,3.07
+2024-02-05,EPL,West Ham,Brighton,4,0,2.85,3.52,2.7
+2023-10-03,EPL,West Ham,Chelsea,4,0,3.12,3.12,2.29
+2023-09-28,EPL,West Ham,Crystal Palace,2,1,2.9,3.76,3.73
+2024-05-18,EPL,West Ham,Everton,2,1,1.66,3.61,2.03
+2024-02-25,EPL,West Ham,Fulham,0,0,2.71,3.82,3.92
+2023-10-12,EPL,West Ham,Liverpool,2,1,3.49,2.55,3.95
+2023-11-27,EPL,West Ham,Luton,2,1,2.29,3.5,3.94
+2024-03-03,EPL,West Ham,Manchester City,2,1,1.7,2.75,2.15
+2023-09-25,EPL,West Ham,Manchester United,2,2,1.76,2.88,2.65
+2024-01-13,EPL,West Ham,Newcastle,1,0,3.23,2.73,2.0
+2024-03-25,EPL,West Ham,Nottingham,2,1,2.12,2.5,2.22
+2023-10-28,EPL,West Ham,Sheffield Utd,3,1,2.65,3.5,3.66
+2023-10-21,EPL,West Ham,Tottenham,4,0,2.44,3.48,3.14
+2024-05-21,EPL,West Ham,Wolves,0,1,2.41,3.64,2.1
+2023-11-03,EPL,West Ham,Burnley,0,2,2.31,3.96,4.04
+2023-12-09,EPL,Wolves,Arsenal,0,1,1.87,3.74,2.49
+2024-02-03,EPL,Wolves,Aston Villa,1,2,2.17,3.59,3.18
+2023-10-23,EPL,Wolves,Bournemouth,0,1,2.0,2.89,1.8
+2024-04-29,EPL,Wolves,Brentford,2,1,2.09,2.86,4.08
+2024-05-12,EPL,Wolves,Brighton,3,3,3.5,3.65,2.75
+2023-09-24,EPL,Wolves,Chelsea,0,0,2.79,2.84,3.41
+2023-12-15,EPL,Wolves,Crystal Palace,0,1,3.18,2.74,1.86
+2023-10-11,EPL,Wolves,Everton,0,1,3.34,3.54,3.27
+2023-09-25,EPL,Wolves,Fulham,2,1,2.27,2.6,1.85
+2023-11-23,EPL,Wolves,Liverpool,2,0,2.09,2.56,3.33
+2024-05-19,EPL,Wolves,Luton,0,1,3.27,3.61,2.47
+2024-03-25,EPL,Wolves,Manchester City,0,4,1.66,3.16,2.43
+2023-12-15,EPL,Wolves,Manchester United,1,2,1.98,3.57,2.46
+2023-11-26,EPL,Wolves,Newcastle,1,0,2.82,3.63,3.61
+2023-11-13,EPL,Wolves,Nottingham,2,0,2.83,3.12,2.77
+2024-01-05,EPL,Wolves,Sheffield Utd,3,0,3.38,3.41,3.87
+2023-08-25,EPL,Wolves,Tottenham,1,2,1.83,2.67,3.11
+2024-01-27,EPL,Wolves,West Ham,5,1,1.52,3.74,3.72
+2023-10-12,EPL,Wolves,Burnley,1,1,3.29,3.68,3.48
+2024-03-07,EPL,Burnley,Arsenal,1,3,3.47,2.89,4.13
+2023-10-15,EPL,Burnley,Aston Villa,0,0,2.55,2.83,4.17
+2024-04-29,EPL,Burnley,Bournemouth,3,2,2.16,2.81,2.0
+2024-05-09,EPL,Burnley,Brentford,1,1,3.06,2.91,2.29
+2023-08-05,EPL,Burnley,Brighton,0,1,2.12,2.87,3.37
+2023-08-19,EPL,Burnley,Chelsea,2,0,3.05,2.57,3.46
+2023-12-23,EPL,Burnley,Crystal Palace,2,0,3.3,3.94,2.87
+2024-05-22,EPL,Burnley,Everton,1,0,1.81,3.74,1.9
+2024-02-17,EPL,Burnley,Fulham,2,1,2.13,3.75,1.92
+2024-03-17,EPL,Burnley,Liverpool,1,0,2.56,3.52,2.83
+2023-08-04,EPL,Burnley,Luton,0,3,3.04,3.25,2.84
+2023-11-14,EPL,Burnley,Manchester City,0,1,1.51,3.97,4.12
+2024-04-23,EPL,Burnley,Manchester United,1,3,2.41,3.67,4.19
+2024-02-18,EPL,Burnley,Newcastle,1,0,2.75,2.83,2.54
+2023-08-25,EPL,Burnley,Nottingham,0,0,3.09,3.59,3.46
+2023-09-17,EPL,Burnley,Sheffield Utd,0,0,1.83,2.85,1.86
+2023-11-29,EPL,Burnley,Tottenham,0,1,2.34,2.58,1.89
+2024-03-26,EPL,Burnley,West Ham,0,1,1.58,3.38,2.75
+2023-08-12,EPL,Burnley,Wolves,2,2,2.32,2.75,2.33
+2024-05-18,LaLiga,Alaves,Almeria,0,0,2.4,3.01,3.89
+2024-02-11,LaLiga,Alaves,Athletic Club,1,1,2.47,3.54,3.13
+2024-01-11,LaLiga,Alaves,Atletico Madrid,0,2,2.32,2.69,2.21
+2024-03-18,LaLiga,Alaves,Barcelona,2,2,1.72,3.47,3.9
+2023-12-04,LaLiga,Alaves,Cadiz,1,0,2.57,2.62,1.88
+2024-01-06,LaLiga,Alaves,Celta Vigo,2,0,2.82,3.37,3.88
+2024-04-29,LaLiga,Alaves,Elche,1,1,2.5,3.47,1.86
+2023-11-03,LaLiga,Alaves,Espanyol,0,0,2.44,3.24,2.27
+2024-02-11,LaLiga,Alaves,Getafe,3,1,2.15,3.51,3.23
+2024-05-24,LaLiga,Alaves,Girona,2,1,1.97,3.44,3.59
+2024-05-09,LaLiga,Alaves,Mallorca,0,1,2.97,3.01,2.95
+2024-03-13,LaLiga,Alaves,Osasuna,1,0,3.18,3.22,3.67
+2024-05-06,LaLiga,Alaves,Rayo Vallecano,3,2,2.23,3.32,3.82
+2024-01-11,LaLiga,Alaves,Real Betis,1,6,2.73,3.37,2.41
+2024-02-22,LaLiga,Alaves,Real Madrid,2,0,2.96,2.99,3.4
+2024-01-16,LaLiga,Alaves,Real Sociedad,0,0,2.42,3.25,2.56
+2024-04-29,LaLiga,Alaves,Sevilla,1,1,2.61,2.72,2.02
+2023-10-11,LaLiga,Alaves,Valencia,4,2,1.69,2.97,2.03
+2023-11-19,LaLiga,Alaves,Villarreal,1,4,2.14,3.23,3.86
+2024-02-28,LaLiga,Almeria,Alaves,2,0,2.9,3.63,3.89
+2023-10-25,LaLiga,Almeria,Athletic Club,1,0,2.12,3.24,3.71
+2024-05-25,LaLiga,Almeria,Atletico Madrid,1,0,2.06,3.66,3.36
+2023-09-11,LaLiga,Almeria,Barcelona,1,0,3.14,2.56,3.0
+2024-04-19,LaLiga,Almeria,Cadiz,1,2,2.78,3.2,2.26
+2023-10-28,LaLiga,Almeria,Celta Vigo,2,1,3.17,2.95,4.12
+2024-05-05,LaLiga,Almeria,Elche,1,1,2.14,3.37,2.63
+2023-09-04,LaLiga,Almeria,Espanyol,0,0,2.82,4.0,2.88
+2023-11-14,LaLiga,Almeria,Getafe,0,1,2.73,3.42,2.9
+2023-12-16,LaLiga,Almeria,Girona,2,0,2.02,3.29,2.07
+2023-12-10,LaLiga,Almeria,Mallorca,1,0,1.92,2.59,3.13
+2024-05-09,LaLiga,Almeria,Osasuna,1,2,2.69,2.72,2.21
+2023-12-10,LaLiga,Almeria,Rayo Vallecano,3,1,1.9,2.97,3.7
+2023-10-26,LaLiga,Almeria,Real Betis,1,1,2.15,3.09,3.25
+2023-08-12,LaLiga,Almeria,Real Madrid,2,1,3.4,2.53,4.16
+2024-04-27,LaLiga,Almeria,Real Sociedad,0,0,2.72,2.54,2.08
+2023-08-11,LaLiga,Almeria,Sevilla,1,2,3.15,3.38,2.65
+2024-03-07,LaLiga,Almeria,Valencia,4,2,1.53,3.22,1.85
+2023-12-01,LaLiga,Almeria,Villarreal,3,1,1.83,2.78,2.29
+2023-08-08,LaLiga,Athletic Club,Alaves,1,0,3.18,2.72,3.01
+2023-08-15,LaLiga,Athletic Club,Almeria,1,1,3.06,3.73,3.97
+2023-08-12,LaLiga,Athletic Club,Atletico Madrid,1,1,3.47,3.69,3.62
+2024-02-06,LaLiga,Athletic Club,Barcelona,0,2,2.26,3.33,1.98
+2024-03-07,LaLiga,Athletic Club,Cadiz,1,1,2.17,2.77,2.04
+2023-08-25,LaLiga,Athletic Club,Celta Vigo,2,0,1.6,3.43,2.3
+2023-12-25,LaLiga,Athletic Club,Elche,2,1,3.49,2.86,3.9
+2024-05-01,LaLiga,Athletic Club,Espanyol,1,1,2.17,3.6,2.81
+2024-01-15,LaLiga,Athletic Club,Getafe,2,1,2.6,3.1,3.05
+2024-03-01,LaLiga,Athletic Club,Girona,2,0,3.26,3.86,4.18
+2023-12-24,LaLiga,Athletic Club,Mallorca,1,1,2.65,2.74,2.93
+2024-01-17,LaLiga,Athletic Club,Osasuna,0,1,2.45,2.56,3.48
+2024-01-24,LaLiga,Athletic Club,Rayo Vallecano,1,1,1.77,2.89,2.81
+2023-09-07,LaLiga,Athletic Club,Real Betis,1,1,1.68,2.98,2.05
+2024-03-28,LaLiga,Athletic Club,Real Madrid,0,0,2.22,2.69,2.41
+2024-03-08,LaLiga,Athletic Club,Real Sociedad,1,1,3.12,3.14,3.6
+2023-09-03,LaLiga,Athletic Club,Sevilla,1,0,2.37,3.39,3.22
+2023-10-27,LaLiga,Athletic Club,Valencia,0,3,2.3,3.72,1.83
+2023-10-08,LaLiga,Athletic Club,Villarreal,2,0,2.42,3.35,3.39
+2024-04-12,LaLiga,Atletico Madrid,Alaves,3,0,3.29,2.88,2.33
+2024-02-15,LaLiga,Atletico Madrid,Almeria,1,1,2.13,3.12,2.3
+2023-12-08,LaLiga,Atletico Madrid,Athletic Club,4,2,3.43,3.14,3.32
+2024-02-08,LaLiga,Atletico Madrid,Barcelona,0,0,2.77,3.1,1.82
+2023-11-08,LaLiga,Atletico Madrid,Cadiz,3,1,2.25,3.01,1.95
+2023-10-22,LaLiga,Atletico Madrid,Celta Vigo,0,0,3.25,2.95,3.86
+2024-01-21,LaLiga,Atletico Madrid,Elche,0,3,2.79,3.27,2.09
+2024-03-09,LaLiga,Atletico Madrid,Espanyol,1,2,3.39,3.81,2.49
+2023-08-07,LaLiga,Atletico Madrid,Getafe,2,3,2.93,3.21,3.84
+2024-02-25,LaLiga,Atletico Madrid,Girona,2,1,2.42,3.74,3.79
+2023-09-19,LaLiga,Atletico Madrid,Mallorca,3,2,2.11,2.99,1.97
+2024-02-05,LaLiga,Atletico Madrid,Osasuna,0,3,1.78,2.52,3.11
+2024-02-08,LaLiga,Atletico Madrid,Rayo Vallecano,1,1,2.52,2.71,4.16
+2024-04-01,LaLiga,Atletico Madrid,Real Betis,2,0,3.14,3.84,3.85
+2023-10-20,LaLiga,Atletico Madrid,Real Madrid,1,2,3.49,3.15,4.01
+2024-02-01,LaLiga,Atletico Madrid,Real Sociedad,0,0,1.71,3.33,3.03
+2023-12-03,LaLiga,Atletico Madrid,Sevilla,4,1,2.2,3.06,3.29
+2023-10-26,LaLiga,Atletico Madrid,Valencia,0,1,3.0,2.91,3.3
+2024-02-12,LaLiga,Atletico Madrid,Villarreal,3,2,3.48,3.22,4.17
+2024-04-07,LaLiga,Barcelona,Alaves,3,1,2.15,3.93,2.09
+2023-10-22,LaLiga,Barcelona,Almeria,0,2,2.36,2.59,2.34
+2024-04-03,LaLiga,Barcelona,Athletic Club,4,0,3.49,2.97,3.42
+2023-11-22,LaLiga,Barcelona,Atletico Madrid,2,0,1.88,3.73,3.11
+2023-09-30,LaLiga,Barcelona,Cadiz,0,1,2.47,2.82,2.08
+2024-01-09,LaLiga,Barcelona,Celta Vigo,0,3,2.25,3.09,3.11
+2023-12-28,LaLiga,Barcelona,Elche,0,1,2.98,3.47,2.17
+2023-09-13,LaLiga,Barcelona,Espanyol,1,0,3.44,3.6,3.48
+2024-01-01,LaLiga,Barcelona,Getafe,3,1,3.04,3.44,3.32
+2024-01-05,LaLiga,Barcelona,Girona,5,3,3.13,3.07,2.12
+2023-09-10,LaLiga,Barcelona,Mallorca,0,1,2.55,3.64,3.51
+2023-10-28,LaLiga,Barcelona,Osasuna,1,1,2.87,2.54,3.46
+2023-11-28,LaLiga,Barcelona,Rayo Vallecano,1,0,2.59,2.85,3.84
+2023-11-02,LaLiga,Barcelona,Real Betis,1,0,1.91,3.61,3.11
+2023-11-09,LaLiga,Barcelona,Real Madrid,1,0,2.7,2.8,3.94
+2024-02-21,LaLiga,Barcelona,Real Sociedad,1,1,2.01,3.2,2.34
+2024-05-24,LaLiga,Barcelona,Sevilla,1,2,2.61,2.95,2.83
+2023-12-07,LaLiga,Barcelona,Valencia,5,1,1.6,3.1,3.42
+2024-03-20,LaLiga,Barcelona,Villarreal,1,0,1.94,2.67,3.23
+2023-08-02,LaLiga,Cadiz,Alaves,1,0,2.35,3.21,3.96
+2023-10-05,LaLiga,Cadiz,Almeria,1,0,1.54,3.04,2.6
+2024-01-09,LaLiga,Cadiz,Athletic Club,4,1,3.37,3.27,2.99
+2023-09-17,LaLiga,Cadiz,Atletico Madrid,2,0,2.67,2.81,3.84
+2023-11-01,LaLiga,Cadiz,Barcelona,1,3,2.07,3.28,3.6
+2023-11-27,LaLiga,Cadiz,Celta Vigo,3,1,2.02,2.58,3.54
+2023-11-14,LaLiga,Cadiz,Elche,1,1,2.92,3.85,3.2
+2024-04-23,LaLiga,Cadiz,Espanyol,1,0,2.75,3.4,2.98
+2024-04-09,LaLiga,Cadiz,Getafe,1,1,2.82,3.16,2.46
+2023-09-13,LaLiga,Cadiz,Girona,3,1,2.13,3.78,1.9
+2024-04-04,LaLiga,Cadiz,Mallorca,0,1,1.86,2.92,2.9
+2023-09-01,LaLiga,Cadiz,Osasuna,3,1,3.46,3.2,3.7
+2024-01-22,LaLiga,Cadiz,Rayo Vallecano,1,2,2.34,2.56,2.88
+2024-01-19,LaLiga,Cadiz,Real Betis,1,0,1.96,3.11,4.18
+2024-05-01,LaLiga,Cadiz,Real Madrid,1,2,1.9,2.9,2.21
+2023-11-20,LaLiga,Cadiz,Real Sociedad,0,0,2.72,3.32,2.4
+2023-11-16,LaLiga,Cadiz,Sevilla,1,0,3.43,3.07,3.25
+2023-08-05,LaLiga,Cadiz,Valencia,2,2,1.88,3.58,2.45
+2024-03-15,LaLiga,Cadiz,Villarreal,2,1,3.01,3.21,2.34
+2024-03-06,LaLiga,Celta Vigo,Alaves,1,0,3.19,2.81,4.09
+2023-10-29,LaLiga,Celta Vigo,Almeria,2,0,3.13,3.83,2.01
+2023-09-11,LaLiga,Celta Vigo,Athletic Club,2,4,2.36,3.44,2.32
+2024-03-08,LaLiga,Celta Vigo,Atletico Madrid,1,1,2.27,2.92,2.53
+2023-10-02,LaLiga,Celta Vigo,Barcelona,4,1,2.81,2.91,3.22
+2023-10-15,LaLiga,Celta Vigo,Cadiz,0,0,1.96,2.93,2.69
+2023-12-28,LaLiga,Celta Vigo,Elche,4,0,1.65,2.92,3.2
+2024-05-25,LaLiga,Celta Vigo,Espanyol,0,3,2.5,3.86,3.52
+2024-03-29,LaLiga,Celta Vigo,Getafe,2,3,2.46,2.6,3.12
+2024-01-03,LaLiga,Celta Vigo,Girona,0,2,2.12,3.1,3.01
+2024-04-05,LaLiga,Celta Vigo,Mallorca,1,3,1.83,3.0,4.06
+2024-02-09,LaLiga,Celta Vigo,Osasuna,1,4,2.94,2.92,2.24
+2024-05-22,LaLiga,Celta Vigo,Rayo Vallecano,1,0,2.36,2.54,3.68
+2024-04-22,LaLiga,Celta Vigo,Real Betis,1,1,2.52,3.86,3.68
+2024-01-29,LaLiga,Celta Vigo,Real Madrid,0,1,3.28,2.89,2.93
+2023-12-31,LaLiga,Celta Vigo,Real Sociedad,3,1,2.38,3.27,2.42
+2023-10-26,LaLiga,Celta Vigo,Sevilla,0,2,3.09,3.44,4.05
+2024-04-02,LaLiga,Celta Vigo,Valencia,3,2,2.58,3.3,2.77
+2023-08-14,LaLiga,Celta Vigo,Villarreal,2,1,2.09,2.64,3.4
+2024-04-21,LaLiga,Elche,Alaves,1,1,3.06,3.23,3.71
+2023-12-07,LaLiga,Elche,Almeria,1,0,1.97,2.72,2.24
+2023-10-11,LaLiga,Elche,Athletic Club,1,3,2.67,3.58,2.69
+2024-04-11,LaLiga,Elche,Atletico Madrid,0,1,2.7,3.33,3.03
+2024-01-06,LaLiga,Elche,Barcelona,2,0,2.05,3.6,1.92
+2023-12-18,LaLiga,Elche,Cadiz,0,0,3.4,3.57,1.82
+2024-04-08,LaLiga,Elche,Celta Vigo,4,0,2.26,3.24,1.82
+2023-08-03,LaLiga,Elche,Espanyol,1,3,1.77,3.93,1.97
+2024-03-18,LaLiga,Elche,Getafe,1,0,2.93,2.91,3.62
+2024-01-15,LaLiga,Elche,Girona,1,2,2.93,3.04,2.44
+2024-03-28,LaLiga,Elche,Mallorca,1,1,1.62,3.55,1.82
+2024-03-03,LaLiga,Elche,Osasuna,2,1,3.32,3.78,1.93
+2023-12-06,LaLiga,Elche,Rayo Vallecano,1,1,2.05,3.21,2.6
+2023-10-14,LaLiga,Elche,Real Betis,2,0,2.4,2.94,4.03
+2023-09-08,LaLiga,Elche,Real Madrid,0,1,3.36,3.8,3.5
+2024-05-04,LaLiga,Elche,Real Sociedad,2,3,3.11,2.88,3.78
+2024-05-26,LaLiga,Elche,Sevilla,1,1,3.09,2.75,2.05
+2023-10-31,LaLiga,Elche,Valencia,1,0,3.24,3.74,3.3
+2023-09-16,LaLiga,Elche,Villarreal,0,0,2.02,3.08,4.06
+2023-12-03,LaLiga,Espanyol,Alaves,1,1,1.84,3.16,2.91
+2023-09-08,LaLiga,Espanyol,Almeria,2,0,3.45,3.96,1.96
+2024-02-07,LaLiga,Espanyol,Athletic Club,1,3,2.22,3.74,3.48
+2023-10-24,LaLiga,Espanyol,Atletico Madrid,1,2,1.63,3.96,2.66
+2024-04-10,LaLiga,Espanyol,Barcelona,3,0,2.83,2.65,1.83
+2024-03-04,LaLiga,Espanyol,Cadiz,4,2,3.25,2.86,3.12
+2024-04-05,LaLiga,Espanyol,Celta Vigo,3,1,2.55,3.37,3.44
+2023-11-01,LaLiga,Espanyol,Elche,1,2,1.53,2.57,3.17
+2024-03-07,LaLiga,Espanyol,Getafe,2,0,2.93,3.53,3.94
+2023-12-31,LaLiga,Espanyol,Girona,2,1,1.71,3.72,3.19
+2023-10-04,LaLiga,Espanyol,Mallorca,2,2,1.54,3.15,1.88
+2023-08-24,LaLiga,Espanyol,Osasuna,2,1,1.79,3.64,3.0
+2024-04-05,LaLiga,Espanyol,Rayo Vallecano,1,0,2.2,3.75,2.98
+2023-09-08,LaLiga,Espanyol,Real Betis,1,2,3.33,2.9,3.95
+2023-08-01,LaLiga,Espanyol,Real Madrid,1,3,2.44,2.61,3.76
+2023-08-22,LaLiga,Espanyol,Real Sociedad,1,0,2.4,3.6,3.82
+2023-08-22,LaLiga,Espanyol,Sevilla,1,0,1.96,2.83,1.93
+2024-02-04,LaLiga,Espanyol,Valencia,0,0,2.64,3.75,4.18
+2024-02-27,LaLiga,Espanyol,Villarreal,4,1,3.21,3.73,2.88
+2023-09-01,LaLiga,Getafe,Alaves,0,1,3.38,2.76,3.9
+2024-02-01,LaLiga,Getafe,Almeria,0,0,1.51,2.74,2.64
+2024-03-18,LaLiga,Getafe,Athletic Club,1,1,1.97,3.48,2.77
+2023-09-27,LaLiga,Getafe,Atletico Madrid,0,1,1.51,3.71,1.98
+2023-11-06,LaLiga,Getafe,Barcelona,0,0,3.09,2.7,4.15
+2023-12-09,LaLiga,Getafe,Cadiz,1,0,1.91,2.89,2.02
+2023-12-08,LaLiga,Getafe,Celta Vigo,3,0,1.64,2.58,2.09
+2024-01-09,LaLiga,Getafe,Elche,2,2,2.77,2.61,2.67
+2023-08-11,LaLiga,Getafe,Espanyol,2,3,2.76,3.13,2.15
+2024-04-11,LaLiga,Getafe,Girona,1,0,1.85,3.43,3.92
+2023-08-27,LaLiga,Getafe,Mallorca,3,2,2.41,3.28,1.82
+2023-12-11,LaLiga,Getafe,Osasuna,2,2,2.38,2.6,3.19
+2023-08-18,LaLiga,Getafe,Rayo Vallecano,0,1,1.91,3.44,2.66
+2024-04-29,LaLiga,Getafe,Real Betis,4,2,2.43,2.87,4.0
+2023-11-12,LaLiga,Getafe,Real Madrid,2,0,1.7,3.43,2.87
+2024-04-25,LaLiga,Getafe,Real Sociedad,0,0,3.37,3.9,2.1
+2023-12-11,LaLiga,Getafe,Sevilla,2,1,3.43,2.93,2.95
+2024-05-19,LaLiga,Getafe,Valencia,1,0,2.0,3.98,2.73
+2023-09-11,LaLiga,Getafe,Villarreal,1,1,3.35,3.05,2.05
+2024-05-20,LaLiga,Girona,Alaves,3,3,3.04,3.72,2.76
+2024-03-01,LaLiga,Girona,Almeria,4,3,3.44,2.72,4.06
+2023-08-11,LaLiga,Girona,Athletic Club,2,2,1.79,2.52,3.16
+2024-04-11,LaLiga,Girona,Atletico Madrid,1,1,3.14,3.5,2.1
+2023-09-17,LaLiga,Girona,Barcelona,2,1,1.81,3.94,3.04
+2024-04-02,LaLiga,Girona,Cadiz,0,4,3.23,3.28,3.41
+2024-01-19,LaLiga,Girona,Celta Vigo,1,3,1.76,3.58,2.04
+2024-01-16,LaLiga,Girona,Elche,1,1,3.03,3.7,2.72
+2023-08-29,LaLiga,Girona,Espanyol,1,0,3.02,2.66,3.01
+2023-12-29,LaLiga,Girona,Getafe,3,2,2.18,2.58,3.13
+2024-03-05,LaLiga,Girona,Mallorca,4,3,1.84,3.17,2.31
+2024-03-15,LaLiga,Girona,Osasuna,1,1,2.06,2.78,2.99
+2023-11-11,LaLiga,Girona,Rayo Vallecano,0,1,2.18,3.35,2.29
+2023-11-30,LaLiga,Girona,Real Betis,1,1,2.36,2.78,2.48
+2023-08-24,LaLiga,Girona,Real Madrid,0,0,3.39,3.96,2.7
+2023-10-25,LaLiga,Girona,Real Sociedad,2,1,1.6,2.67,1.81
+2023-11-09,LaLiga,Girona,Sevilla,2,0,1.9,3.82,2.27
+2024-02-10,LaLiga,Girona,Valencia,2,2,1.72,3.81,3.68
+2024-01-28,LaLiga,Girona,Villarreal,1,2,2.95,3.26,3.43
+2023-12-29,LaLiga,Mallorca,Alaves,2,1,2.24,2.88,2.97
+2024-03-30,LaLiga,Mallorca,Almeria,0,0,2.06,3.05,2.18
+2023-12-13,LaLiga,Mallorca,Athletic Club,3,0,1.72,3.08,2.38
+2024-03-16,LaLiga,Mallorca,Atletico Madrid,0,0,1.7,2.8,4.2
+2024-01-03,LaLiga,Mallorca,Barcelona,0,1,2.72,2.5,3.95
+2023-11-08,LaLiga,Mallorca,Cadiz,3,3,3.05,3.7,2.17
+2024-02-06,LaLiga,Mallorca,Celta Vigo,0,2,2.26,2.57,2.22
+2024-03-10,LaLiga,Mallorca,Elche,2,0,2.27,3.96,2.18
+2024-05-16,LaLiga,Mallorca,Espanyol,1,0,2.59,3.61,3.62
+2023-11-27,LaLiga,Mallorca,Getafe,2,0,2.07,2.99,2.08
+2023-11-13,LaLiga,Mallorca,Girona,4,0,2.42,3.85,1.92
+2023-08-06,LaLiga,Mallorca,Osasuna,5,3,1.89,3.74,3.15
+2023-10-26,LaLiga,Mallorca,Rayo Vallecano,1,3,2.28,3.93,2.57
+2023-12-17,LaLiga,Mallorca,Real Betis,1,1,2.91,2.53,3.31
+2024-04-29,LaLiga,Mallorca,Real Madrid,1,1,3.28,3.23,3.55
+2024-02-13,LaLiga,Mallorca,Real Sociedad,0,1,1.56,3.43,3.02
+2024-03-20,LaLiga,Mallorca,Sevilla,0,0,2.32,3.2,1.93
+2023-09-25,LaLiga,Mallorca,Valencia,1,0,3.02,3.85,3.4
+2024-02-08,LaLiga,Mallorca,Villarreal,3,2,1.51,3.28,1.89
+2023-12-30,LaLiga,Osasuna,Alaves,3,1,3.31,3.31,3.31
+2024-01-17,LaLiga,Osasuna,Almeria,1,0,2.83,3.01,4.05
+2024-01-03,LaLiga,Osasuna,Athletic Club,0,4,2.88,3.47,3.94
+2024-05-24,LaLiga,Osasuna,Atletico Madrid,3,2,2.39,3.34,3.84
+2024-01-13,LaLiga,Osasuna,Barcelona,1,4,2.33,2.95,3.6
+2024-01-23,LaLiga,Osasuna,Cadiz,0,0,2.27,3.87,3.63
+2024-02-26,LaLiga,Osasuna,Celta Vigo,1,1,2.27,3.68,2.98
+2023-10-09,LaLiga,Osasuna,Elche,0,1,2.62,3.33,2.08
+2024-05-02,LaLiga,Osasuna,Espanyol,0,0,1.56,3.39,3.09
+2023-08-23,LaLiga,Osasuna,Getafe,0,3,3.31,2.79,3.28
+2023-09-14,LaLiga,Osasuna,Girona,1,2,2.58,2.61,4.04
+2024-02-20,LaLiga,Osasuna,Mallorca,5,0,1.75,3.39,2.96
+2024-01-27,LaLiga,Osasuna,Rayo Vallecano,0,0,2.27,3.14,3.52
+2023-08-24,LaLiga,Osasuna,Real Betis,1,1,2.32,2.72,3.06
+2024-03-07,LaLiga,Osasuna,Real Madrid,2,1,3.33,3.78,3.44
+2023-08-31,LaLiga,Osasuna,Real Sociedad,2,0,2.95,3.97,2.17
+2023-10-20,LaLiga,Osasuna,Sevilla,1,0,2.96,3.6,1.99
+2023-09-30,LaLiga,Osasuna,Valencia,0,0,1.94,3.89,3.88
+2024-05-12,LaLiga,Osasuna,Villarreal,3,0,2.49,2.63,3.14
+2023-09-21,LaLiga,Rayo Vallecano,Alaves,1,1,2.02,2.54,2.48
+2024-04-16,LaLiga,Rayo Vallecano,Almeria,2,1,2.21,3.55,3.14
+2024-03-15,LaLiga,Rayo Vallecano,Athletic Club,1,0,2.77,3.96,3.78
+2023-11-21,LaLiga,Rayo Vallecano,Atletico Madrid,2,3,2.44,2.57,2.26
+2023-08-12,LaLiga,Rayo Vallecano,Barcelona,1,2,2.0,3.88,3.2
+2024-03-03,LaLiga,Rayo Vallecano,Cadiz,2,0,3.06,2.79,2.01
+2023-09-20,LaLiga,Rayo Vallecano,Celta Vigo,3,0,2.11,3.29,3.36
+2024-05-18,LaLiga,Rayo Vallecano,Elche,2,2,1.78,3.5,3.06
+2024-04-15,LaLiga,Rayo Vallecano,Espanyol,2,1,2.7,3.55,2.02
+2023-10-21,LaLiga,Rayo Vallecano,Getafe,1,1,2.14,2.77,2.37
+2024-05-16,LaLiga,Rayo Vallecano,Girona,1,0,2.22,3.71,2.73
+2023-12-07,LaLiga,Rayo Vallecano,Mallorca,0,1,1.76,3.02,3.74
+2023-08-26,LaLiga,Rayo Vallecano,Osasuna,0,2,1.59,2.89,3.9
+2024-05-11,LaLiga,Rayo Vallecano,Real Betis,2,0,2.59,2.61,3.7
+2023-11-30,LaLiga,Rayo Vallecano,Real Madrid,2,1,2.26,2.96,1.86
+2024-01-15,LaLiga,Rayo Vallecano,Real Sociedad,0,2,2.18,3.25,2.85
+2023-09-17,LaLiga,Rayo Vallecano,Sevilla,0,0,2.38,2.85,2.5
+2024-01-08,LaLiga,Rayo Vallecano,Valencia,3,0,3.22,3.21,1.81
+2024-04-09,LaLiga,Rayo Vallecano,Villarreal,0,2,1.98,3.91,2.21
+2024-04-27,LaLiga,Real Betis,Alaves,3,0,3.5,3.59,2.07
+2024-01-09,LaLiga,Real Betis,Almeria,0,1,3.5,2.93,2.47
+2023-08-08,LaLiga,Real Betis,Athletic Club,0,3,2.16,2.67,3.89
+2023-08-10,LaLiga,Real Betis,Atletico Madrid,1,1,1.61,3.03,2.96
+2023-10-04,LaLiga,Real Betis,Barcelona,5,1,1.71,3.53,2.42
+2023-12-17,LaLiga,Real Betis,Cadiz,0,0,2.76,3.05,3.08
+2023-08-20,LaLiga,Real Betis,Celta Vigo,3,0,3.12,3.26,1.93
+2023-09-01,LaLiga,Real Betis,Elche,5,1,1.93,3.51,2.77
+2023-12-17,LaLiga,Real Betis,Espanyol,3,0,1.82,3.95,4.0
+2023-09-11,LaLiga,Real Betis,Getafe,0,1,2.12,3.26,2.76
+2023-12-31,LaLiga,Real Betis,Girona,2,0,3.32,3.45,1.97
+2023-08-13,LaLiga,Real Betis,Mallorca,0,1,2.13,2.96,2.17
+2024-05-23,LaLiga,Real Betis,Osasuna,1,0,2.46,2.77,2.97
+2023-12-10,LaLiga,Real Betis,Rayo Vallecano,0,0,2.43,3.91,4.04
+2024-05-11,LaLiga,Real Betis,Real Madrid,0,1,3.36,3.08,2.98
+2024-04-09,LaLiga,Real Betis,Real Sociedad,0,1,1.9,2.56,3.34
+2024-01-12,LaLiga,Real Betis,Sevilla,0,2,1.62,3.89,3.36
+2023-12-17,LaLiga,Real Betis,Valencia,2,2,1.58,3.1,3.36
+2024-02-27,LaLiga,Real Betis,Villarreal,1,1,2.39,2.57,3.17
+2023-12-21,LaLiga,Real Madrid,Alaves,1,1,2.63,3.64,2.13
+2023-08-03,LaLiga,Real Madrid,Almeria,0,2,2.44,3.83,3.34
+2024-05-12,LaLiga,Real Madrid,Athletic Club,1,0,3.41,3.46,2.52
+2023-09-15,LaLiga,Real Madrid,Atletico Madrid,0,2,2.65,3.46,3.84
+2023-10-05,LaLiga,Real Madrid,Barcelona,1,0,2.52,3.58,2.65
+2023-11-24,LaLiga,Real Madrid,Cadiz,1,1,3.1,3.02,3.47
+2023-09-26,LaLiga,Real Madrid,Celta Vigo,1,2,1.87,3.75,3.64
+2023-08-20,LaLiga,Real Madrid,Elche,1,0,2.0,2.52,2.2
+2023-08-13,LaLiga,Real Madrid,Espanyol,0,0,1.66,3.03,3.59
+2023-11-18,LaLiga,Real Madrid,Getafe,3,0,2.73,2.5,1.82
+2024-05-07,LaLiga,Real Madrid,Girona,5,1,2.51,2.53,4.04
+2023-12-25,LaLiga,Real Madrid,Mallorca,2,2,2.47,3.24,2.09
+2024-05-09,LaLiga,Real Madrid,Osasuna,6,1,3.35,3.28,1.83
+2023-10-02,LaLiga,Real Madrid,Rayo Vallecano,0,1,2.77,3.34,3.57
+2023-10-27,LaLiga,Real Madrid,Real Betis,1,1,2.55,2.92,1.89
+2024-03-16,LaLiga,Real Madrid,Real Sociedad,2,0,3.17,2.57,2.37
+2023-08-31,LaLiga,Real Madrid,Sevilla,2,0,2.47,3.5,3.07
+2023-11-09,LaLiga,Real Madrid,Valencia,1,1,3.32,3.71,1.96
+2024-03-09,LaLiga,Real Madrid,Villarreal,1,2,3.03,2.6,2.95
+2024-03-22,LaLiga,Real Sociedad,Alaves,2,1,3.23,3.44,3.41
+2024-01-10,LaLiga,Real Sociedad,Almeria,0,1,2.75,3.84,3.01
+2024-02-08,LaLiga,Real Sociedad,Athletic Club,1,0,2.67,3.26,2.56
+2023-12-01,LaLiga,Real Sociedad,Atletico Madrid,1,2,2.75,2.7,3.61
+2024-01-20,LaLiga,Real Sociedad,Barcelona,1,2,3.48,3.66,2.31
+2024-02-14,LaLiga,Real Sociedad,Cadiz,3,2,2.71,3.34,2.97
+2023-12-16,LaLiga,Real Sociedad,Celta Vigo,2,3,1.67,3.87,2.5
+2023-08-06,LaLiga,Real Sociedad,Elche,4,0,1.79,3.42,3.16
+2023-09-15,LaLiga,Real Sociedad,Espanyol,3,4,2.19,3.34,1.98
+2024-03-04,LaLiga,Real Sociedad,Getafe,2,1,2.37,3.73,3.97
+2023-10-30,LaLiga,Real Sociedad,Girona,0,0,2.46,3.3,2.21
+2023-09-25,LaLiga,Real Sociedad,Mallorca,3,0,1.59,3.58,2.87
+2024-01-22,LaLiga,Real Sociedad,Osasuna,1,1,1.6,3.17,2.87
+2023-09-17,LaLiga,Real Sociedad,Rayo Vallecano,0,0,1.64,3.49,2.84
+2024-05-23,LaLiga,Real Sociedad,Real Betis,1,0,2.51,3.32,2.48
+2024-05-07,LaLiga,Real Sociedad,Real Madrid,1,0,2.79,3.38,3.95
+2023-09-18,LaLiga,Real Sociedad,Sevilla,3,0,1.58,3.87,3.8
+2024-04-03,LaLiga,Real Sociedad,Valencia,0,2,1.51,3.5,4.13
+2024-04-27,LaLiga,Real Sociedad,Villarreal,2,1,1.64,2.79,2.31
+2023-09-15,LaLiga,Sevilla,Alaves,1,2,3.49,3.68,4.01
+2023-08-17,LaLiga,Sevilla,Almeria,0,2,2.53,2.9,2.89
+2024-03-15,LaLiga,Sevilla,Athletic Club,2,1,2.86,2.76,3.52
+2024-01-15,LaLiga,Sevilla,Atletico Madrid,1,0,2.25,3.24,3.19
+2024-02-11,LaLiga,Sevilla,Barcelona,2,1,2.23,2.88,3.44
+2024-04-10,LaLiga,Sevilla,Cadiz,4,1,2.35,3.47,1.86
+2023-12-01,LaLiga,Sevilla,Celta Vigo,1,0,1.54,3.53,2.52
+2024-03-03,LaLiga,Sevilla,Elche,2,1,1.85,3.4,2.82
+2023-11-21,LaLiga,Sevilla,Espanyol,2,0,1.67,3.57,2.27
+2024-04-29,LaLiga,Sevilla,Getafe,1,0,2.97,2.58,3.93
+2023-09-28,LaLiga,Sevilla,Girona,0,0,1.55,3.85,2.31
+2024-04-26,LaLiga,Sevilla,Mallorca,0,1,3.01,3.93,3.65
+2024-05-08,LaLiga,Sevilla,Osasuna,1,0,2.37,2.9,3.25
+2023-12-20,LaLiga,Sevilla,Rayo Vallecano,2,1,3.3,3.34,3.88
+2023-11-20,LaLiga,Sevilla,Real Betis,2,1,2.3,3.25,3.4
+2023-10-26,LaLiga,Sevilla,Real Madrid,1,0,2.93,2.87,3.91
+2024-04-19,LaLiga,Sevilla,Real Sociedad,4,1,2.51,3.8,4.09
+2024-04-16,LaLiga,Sevilla,Valencia,1,1,2.01,3.83,3.15
+2023-09-11,LaLiga,Sevilla,Villarreal,3,0,1.98,3.68,1.94
+2023-12-19,LaLiga,Valencia,Alaves,2,2,2.36,2.91,2.72
+2023-10-11,LaLiga,Valencia,Almeria,2,0,2.31,3.09,2.26
+2023-10-28,LaLiga,Valencia,Athletic Club,1,0,2.01,3.74,3.49
+2024-01-20,LaLiga,Valencia,Atletico Madrid,3,0,1.97,3.36,3.77
+2023-08-11,LaLiga,Valencia,Barcelona,0,1,3.34,2.58,3.77
+2024-02-06,LaLiga,Valencia,Cadiz,1,1,1.95,3.9,2.97
+2024-02-24,LaLiga,Valencia,Celta Vigo,2,2,2.96,3.28,1.98
+2023-08-25,LaLiga,Valencia,Elche,2,1,2.97,2.96,2.22
+2023-08-29,LaLiga,Valencia,Espanyol,7,2,2.14,3.62,4.13
+2024-02-26,LaLiga,Valencia,Getafe,1,2,3.3,3.63,2.97
+2024-03-24,LaLiga,Valencia,Girona,2,0,1.76,3.34,3.95
+2023-11-08,LaLiga,Valencia,Mallorca,1,1,2.47,3.53,3.67
+2023-11-03,LaLiga,Valencia,Osasuna,2,0,2.45,3.46,1.89
+2024-04-22,LaLiga,Valencia,Rayo Vallecano,1,1,3.24,3.01,3.65
+2023-12-09,LaLiga,Valencia,Real Betis,2,2,1.84,3.37,3.13
+2024-03-07,LaLiga,Valencia,Real Madrid,1,2,3.26,2.88,3.22
+2024-01-08,LaLiga,Valencia,Real Sociedad,2,0,1.7,2.55,3.14
+2023-08-09,LaLiga,Valencia,Sevilla,1,1,1.57,3.05,2.37
+2023-12-02,LaLiga,Valencia,Villarreal,1,1,3.36,2.51,3.6
+2024-01-30,LaLiga,Villarreal,Alaves,0,0,2.43,3.71,2.23
+2024-05-26,LaLiga,Villarreal,Almeria,3,2,1.83,3.6,2.52
+2024-04-05,LaLiga,Villarreal,Athletic Club,0,1,2.39,3.72,3.93
+2024-01-23,LaLiga,Villarreal,Atletico Madrid,3,0,1.68,3.09,3.51
+2023-10-26,LaLiga,Villarreal,Barcelona,1,0,2.51,3.56,2.4
+2023-10-10,LaLiga,Villarreal,Cadiz,0,0,3.0,3.16,4.04
+2023-12-29,LaLiga,Villarreal,Celta Vigo,1,0,2.18,3.89,1.86
+2024-03-14,LaLiga,Villarreal,Elche,0,1,1.79,3.78,3.43
+2024-01-06,LaLiga,Villarreal,Espanyol,2,0,2.94,3.78,2.42
+2024-03-12,LaLiga,Villarreal,Getafe,0,0,2.42,3.04,3.21
+2023-09-23,LaLiga,Villarreal,Girona,0,3,2.4,3.79,4.07
+2023-11-22,LaLiga,Villarreal,Mallorca,0,0,3.13,2.55,3.07
+2023-08-13,LaLiga,Villarreal,Osasuna,3,0,1.63,3.2,3.77
+2024-05-24,LaLiga,Villarreal,Rayo Vallecano,1,0,2.9,3.69,2.51
+2023-11-15,LaLiga,Villarreal,Real Betis,1,0,2.32,2.93,1.83
+2023-11-22,LaLiga,Villarreal,Real Madrid,1,2,3.18,2.55,4.06
+2024-01-13,LaLiga,Villarreal,Real Sociedad,2,1,2.99,2.64,3.03
+2024-01-10,LaLiga,Villarreal,Sevilla,3,2,2.38,3.24,3.84
+2023-09-24,LaLiga,Villarreal,Valencia,2,0,3.02,3.22,1.91
